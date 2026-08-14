@@ -263,6 +263,26 @@ ul.cv-list .date {
   color: var(--text-muted);
 }
 
+/* ===== Research ===== */
+
+.theme-refs {
+  margin-top: 14px;
+  font-size: 14.5px;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.theme-refs a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+.theme-refs a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
 /* ===== Gallery ===== */
 
 .video-card {
