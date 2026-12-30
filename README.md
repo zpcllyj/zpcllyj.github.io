@@ -8,13 +8,15 @@ Personal site for Pengcheng Zhang. Plain HTML/CSS/JS, served from GitHub Pages, 
 .
 ├── CNAME                       # Custom domain ("pczhang.com")
 ├── index.html                  # Home (bio, Education, Academic Appointments)
+├── research.html               # Research themes and selected papers
 ├── publications.html           # Publications grouped by Submitted / year
 ├── gallery.html                # Cloud / atmosphere videos
 ├── calendar.html               # Hidden: weekly schedule (linked nowhere; share URL directly)
 ├── schedule.html               # Redirect → calendar.html
 ├── assets/
+│   ├── fonts/                  # Charter, its license, and the Chinese name subset
 │   ├── style.css               # Shared stylesheet (CSS vars at top)
-│   └── script.js               # Email assembly (anti-scraper)
+│   └── script.js               # Email assembly and footer
 ├── images/
 │   └── profile.jpg
 └── files/
@@ -22,6 +24,7 @@ Personal site for Pengcheng Zhang. Plain HTML/CSS/JS, served from GitHub Pages, 
     ├── CloudTops.mp4
     ├── marine_layer.mp4
     └── paper/                  # Per-paper PDFs (linked from publications.html)
+        ├── 2026_Zhang_NatGeo.pdf
         ├── 2025_Zhang_JAS.pdf
         ├── 2025_Peng_NatGeo.pdf
         ├── 2025_Xie_npj.pdf
@@ -32,7 +35,7 @@ Personal site for Pengcheng Zhang. Plain HTML/CSS/JS, served from GitHub Pages, 
 
 ## Navigation
 
-Three top-level pages: **Home**, **Publications**, **Gallery**.
+The main navigation links to **Home**, **Research**, **Publications**, and **Gallery**.
 `calendar.html` and `schedule.html` are intentionally absent from the nav.
 `/calendar` shows my Google Calendar embedded in the site's layout (ctz set
 to America/Chicago). `/schedule` is a meta-refresh + JS redirect to
@@ -41,14 +44,10 @@ to America/Chicago). `/schedule` is a meta-refresh + JS redirect to
 
 ## Fonts
 
-The site uses the **system font stack** only — no webfont files, no Google
-Fonts. The stack (`-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-…`) renders SF Pro on macOS/iOS, Segoe UI on Windows, Roboto on Android,
-and reasonable defaults elsewhere. This keeps the site equally fast
-worldwide (including mainland China) with zero font-loading delay.
-
-If `assets/fonts/` still exists from the previous Geist-based design, it
-can be safely deleted.
+The site serves Bitstream Charter in four styles from `assets/fonts/`.
+Keep `Charter license.txt` with the fonts. The first fallback is Times New Roman.
+The home page uses `stzhongsong-name.woff2`, a subset of STZhongsong
+containing only 张鹏程. All font URLs are relative to `assets/style.css`.
 
 ## Anti-scraper email handling
 
